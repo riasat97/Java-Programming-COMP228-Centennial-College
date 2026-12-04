@@ -6,6 +6,13 @@
 **Environment:** Java 25 (or Java 21+), JavaFX SDK 25, MySQL 8+, MySQL Connector/J, Eclipse IDE (Standard JavaFX Project — No Maven Required)
 
 > **Educational Simulation Only:** Uses fictional test accounts in a local MySQL database (`campus_atm_db`). Does not connect to any real bank, payment gateway, debit card, or real customer record.
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/587e1b14-d4e9-493a-8f3c-91c2addf7284" />
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/035ee3e7-4ee2-4db7-b749-c945a084f117" />
+<img width="1912" height="1078" alt="image" src="https://github.com/user-attachments/assets/89656cdd-f459-41fe-90fb-40459db534aa" />
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/43a4d88f-3761-4f44-b142-f43534404736" />
+<img width="1912" height="1073" alt="image" src="https://github.com/user-attachments/assets/841863ab-29e2-4448-81b8-367fa974051b" />
+<img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/fa430301-50c2-4129-8eb5-529fa27f4254" />
+<img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/4a648249-f902-421d-94d6-f7f0ff8342c2" />
 
 ---
 
