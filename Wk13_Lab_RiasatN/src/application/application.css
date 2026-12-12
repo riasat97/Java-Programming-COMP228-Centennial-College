@@ -1,0 +1,34 @@
+/* JavaFX CSS - Leave this comment until you have at least create one rule which uses -fx-Property */
+.root {
+    -fx-font-family: "Segoe UI", "Tahoma", sans-serif;
+    -fx-background-color: #f4f6f9;
+}
+
+.header-bar {
+    -fx-background-color: #163a5f;
+    -fx-padding: 16 22 16 22;
+}
+
+.card-pane {
+    -fx-background-color: white;
+    -fx-border-color: #d0d7de;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 18;
+}
+
+.generate-btn {
+    -fx-background-color: #167545;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 13.5px;
+    -fx-cursor: hand;
+}
+
+.latest-box {
+    -fx-background-color: #eef5fc;
+    -fx-border-color: #b6d4fe;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 12;
+}
