@@ -14,6 +14,7 @@
 <img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/fa430301-50c2-4129-8eb5-529fa27f4254" />
 <img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/4a648249-f902-421d-94d6-f7f0ff8342c2" />
 
+YouTube: https://youtu.be/tgCAyoD2kss
 ---
 
 ## 1. Architecture (4-Package Layered Design)
