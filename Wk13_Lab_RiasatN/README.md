@@ -1,9 +1,11 @@
-# Lab 6 — JavaFX Lotto Number Generator
+# WK13 LAB — JavaFX Lotto Number Generator
 
 **Student:** Riasat Raihan Noor  
 **Course:** COMP228 — Java Programming (Week 13 Lab Work)  
 **Project Name:** `JavaFX Lotto Number Generator`  
 **Environment:** Java 21, JavaFX SDK 21, MySQL 8+, MySQL Connector/J, Eclipse IDE
+<img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/33bae5ec-2689-43e4-a295-6792f623eecb" />
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/bbbee54e-b98f-4bdb-9bf5-92cc814679bd" />
 
 ---
 
