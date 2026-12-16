@@ -1,0 +1,3 @@
+db.url=jdbc:mysql://localhost:3306/vehicle_service_db
+db.user=YOUR_MYSQL_USERNAME
+db.password=YOUR_MYSQL_PASSWORD
