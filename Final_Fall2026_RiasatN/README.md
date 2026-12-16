@@ -5,6 +5,7 @@
 **Assessment:** Final Practical Exam – Fall 2026 (Section C)  
 **Project Name:** `Final_Fall2026_RiasatN`  
 **Tech Stack:** JDK 25 (Compiler Compliance 25) • JavaFX SDK 25 • MySQL 8+ • JDBC (MySQL Connector/J) • Eclipse IDE (Non-Maven / Non-Gradle)
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/6871e9da-587f-4f92-9bc2-a96c2447381d" />
 
 ---
 
